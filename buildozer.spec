@@ -1,5 +1,5 @@
 [app]
-title = Kasir Terminal ardi
+title = Kasir Terminal Ardi
 package.name = kasirterminalardi
 package.domain = org.kampusardi
 source.dir = .
